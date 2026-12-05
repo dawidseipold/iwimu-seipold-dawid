@@ -1,0 +1,103 @@
+|--- rodzaj_zlecenia_flexcel <= 0.500
+|   |--- class: PRZEKAZUJĘ GRAFIKOM
+|--- rodzaj_zlecenia_flexcel >  0.500
+|   |--- liniatura <= 132.500
+|   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |--- liniatura >  132.500
+|   |   |--- liniatura <= 133.500
+|   |   |   |--- podloze_folia <= 0.500
+|   |   |   |   |--- rodzaj_plyty_rewers <= 0.500
+|   |   |   |   |   |--- grubosc_plyty <= 1.275
+|   |   |   |   |   |   |--- class: PALETKA 133 PAPIER [BEZ TAGU]
+|   |   |   |   |   |--- grubosc_plyty >  1.275
+|   |   |   |   |   |   |--- grubosc_plyty <= 1.520
+|   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |--- grubosc_plyty >  1.520
+|   |   |   |   |   |   |   |--- class: PALETKA 133 PAPIER [TAG 1_7]
+|   |   |   |   |--- rodzaj_plyty_rewers >  0.500
+|   |   |   |   |   |--- grubosc_plyty <= 1.420
+|   |   |   |   |   |   |--- class: PALETKA 133 PAPIER [TAG REWERS]
+|   |   |   |   |   |--- grubosc_plyty >  1.420
+|   |   |   |   |   |   |--- class: PALETKA 133 PAPIER [TAG 1_7_REWERS]
+|   |   |   |--- podloze_folia >  0.500
+|   |   |   |   |--- rodzaj_plyty_rewers <= 0.500
+|   |   |   |   |   |--- grubosc_plyty <= 1.425
+|   |   |   |   |   |   |--- class: PALETKA 133 FOLIA [BEZ TAGU]
+|   |   |   |   |   |--- grubosc_plyty >  1.425
+|   |   |   |   |   |   |--- class: PALETKA 133 FOLIA [TAG 1_7]
+|   |   |   |   |--- rodzaj_plyty_rewers >  0.500
+|   |   |   |   |   |--- grubosc_plyty <= 1.415
+|   |   |   |   |   |   |--- class: PALETKA 133 FOLIA [TAG REWERS]
+|   |   |   |   |   |--- grubosc_plyty >  1.415
+|   |   |   |   |   |   |--- class: PALETKA 133 FOLIA [TAG 1_7_REWERS]
+|   |   |--- liniatura >  133.500
+|   |   |   |--- liniatura <= 175.500
+|   |   |   |   |--- liniatura <= 174.500
+|   |   |   |   |   |--- liniatura <= 150.500
+|   |   |   |   |   |   |--- liniatura <= 149.500
+|   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |--- liniatura >  149.500
+|   |   |   |   |   |   |   |--- rodzaj_plyty_awers <= 0.500
+|   |   |   |   |   |   |   |   |--- podloze_papier <= 0.500
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.420
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 FOLIA [TAG REWERS]
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.420
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 FOLIA [TAG 1_7_REWERS]
+|   |   |   |   |   |   |   |   |--- podloze_papier >  0.500
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.425
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 PAPIER [TAG REWERS]
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.425
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 PAPIER [TAG 1_7_REWERS]
+|   |   |   |   |   |   |   |--- rodzaj_plyty_awers >  0.500
+|   |   |   |   |   |   |   |   |--- podloze_papier <= 0.500
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.420
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 FOLIA [BEZ TAGU]
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.420
+|   |   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.835
+|   |   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 FOLIA [TAG 1_7]
+|   |   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.835
+|   |   |   |   |   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |   |   |--- podloze_papier >  0.500
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.420
+|   |   |   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.080
+|   |   |   |   |   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.080
+|   |   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 PAPIER [BEZ TAGU]
+|   |   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.420
+|   |   |   |   |   |   |   |   |   |   |--- class: PALETKA 150 PAPIER [TAG 1_7]
+|   |   |   |   |   |--- liniatura >  150.500
+|   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |--- liniatura >  174.500
+|   |   |   |   |   |--- grubosc_plyty <= 1.420
+|   |   |   |   |   |   |--- podloze_folia <= 0.500
+|   |   |   |   |   |   |   |--- rodzaj_plyty_awers <= 0.500
+|   |   |   |   |   |   |   |   |--- class: PALETKA 175 PAPIER [TAG REWERS]
+|   |   |   |   |   |   |   |--- rodzaj_plyty_awers >  0.500
+|   |   |   |   |   |   |   |   |--- class: PALETKA 175 PAPIER [BEZ TAGU]
+|   |   |   |   |   |   |--- podloze_folia >  0.500
+|   |   |   |   |   |   |   |--- rodzaj_plyty_rewers <= 0.500
+|   |   |   |   |   |   |   |   |--- class: PALETKA 175 FOLIA [BEZ TAGU]
+|   |   |   |   |   |   |   |--- rodzaj_plyty_rewers >  0.500
+|   |   |   |   |   |   |   |   |--- class: PALETKA 175 FOLIA [TAG REWERS]
+|   |   |   |   |   |--- grubosc_plyty >  1.420
+|   |   |   |   |   |   |--- rodzaj_plyty_rewers <= 0.500
+|   |   |   |   |   |   |   |--- podloze_folia <= 0.500
+|   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.785
+|   |   |   |   |   |   |   |   |   |--- class: PALETKA 175 PAPIER [TAG 1_7]
+|   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.785
+|   |   |   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |   |--- podloze_folia >  0.500
+|   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.830
+|   |   |   |   |   |   |   |   |   |--- class: PALETKA 175 FOLIA [TAG 1_7]
+|   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.830
+|   |   |   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |   |   |   |--- rodzaj_plyty_rewers >  0.500
+|   |   |   |   |   |   |   |--- podloze_folia <= 0.500
+|   |   |   |   |   |   |   |   |--- class: PALETKA 175 PAPIER [TAG 1_7_REWERS]
+|   |   |   |   |   |   |   |--- podloze_folia >  0.500
+|   |   |   |   |   |   |   |   |--- grubosc_plyty <= 1.785
+|   |   |   |   |   |   |   |   |   |--- class: PALETKA 175 FOLIA [TAG 1_7_REWERS]
+|   |   |   |   |   |   |   |   |--- grubosc_plyty >  1.785
+|   |   |   |   |   |   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM
+|   |   |   |--- liniatura >  175.500
+|   |   |   |   |--- class: PRZEKAZUJĘ GRAFIKOM

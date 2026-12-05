@@ -35,6 +35,8 @@ PRZYPADKI = [
      "PALETKA 150 FOLIA [TAG 1_7_REWERS]", ["P4", "R17"]),
     ("T8", "luka w tagu", flexcel(175, "papier", 1.5, "awers"),  # niestandardowa grubość: brak tagu, ratuje R26
      "PRZEKAZUJĘ GRAFIKOM", ["R26"]),
+    ("T9", "tolerancja", flexcel(150, "folia", 1.12, "rewers"),  # grubość w tolerancji 1.10–1.19 (Z4)
+     "PALETKA 150 FOLIA [TAG REWERS]", ["P2", "R15"]),
 ]
 
 ok = 0

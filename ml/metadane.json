@@ -1,0 +1,113 @@
+{
+  "baza": "wiedza/moja_dziedzina.json",
+  "seed": 42,
+  "probkowanie": {
+    "A_siatka_standardowa": "pełne wyliczenie: flexcel × liniatura {133,150,175} × podłoże × grubość 1.10–1.19 i 1.65–1.75 co 0.01 × rodzaj płyty",
+    "B_losowanie": "800 losowań jednostajnych z domen atrybutów (liniatura całkowita 100–200, grubość 1.00–2.00 co 0.01, wybory po równo)"
+  },
+  "szum_etykiet": null,
+  "liczba_wierszy": 1052,
+  "unikalne_wejscia": 1045,
+  "przypadki_bez_decyzji": 0,
+  "slownik_danych": {
+    "sample_id": {
+      "znaczenie": "identyfikator przypadku",
+      "typ": "liczba",
+      "rola": "identyfikator"
+    },
+    "rodzaj_zlecenia": {
+      "znaczenie": "Jaki jest rodzaj zlecenia?",
+      "typ": "wybor",
+      "dozwolone": [
+        "proof",
+        "flexcel"
+      ],
+      "rola": "cecha"
+    },
+    "liniatura": {
+      "znaczenie": "Podaj liniaturę (133, 150 lub 175):",
+      "typ": "liczba",
+      "dozwolone": [
+        100,
+        200
+      ],
+      "rola": "cecha"
+    },
+    "podloze": {
+      "znaczenie": "Jakie jest podłoże?",
+      "typ": "wybor",
+      "dozwolone": [
+        "papier",
+        "folia"
+      ],
+      "rola": "cecha"
+    },
+    "grubosc_plyty": {
+      "znaczenie": "Podaj grubość płyty (ok. 1.14 lub 1.7):",
+      "typ": "liczba",
+      "dozwolone": [
+        1.0,
+        2.0
+      ],
+      "rola": "cecha"
+    },
+    "rodzaj_plyty": {
+      "znaczenie": "Jaki jest rodzaj płyty?",
+      "typ": "wybor",
+      "dozwolone": [
+        "awers",
+        "rewers"
+      ],
+      "rola": "cecha"
+    },
+    "decyzja": {
+      "znaczenie": "decyzja silnika (wnioskowanie w przód)",
+      "typ": "tekst",
+      "dozwolone": [
+        "PRZEKAZUJĘ GRAFIKOM",
+        "PALETKA 133 PAPIER [BEZ TAGU]",
+        "PALETKA 133 PAPIER [TAG REWERS]",
+        "PALETKA 133 PAPIER [TAG 1_7]",
+        "PALETKA 133 PAPIER [TAG 1_7_REWERS]",
+        "PALETKA 133 FOLIA [BEZ TAGU]",
+        "PALETKA 133 FOLIA [TAG REWERS]",
+        "PALETKA 133 FOLIA [TAG 1_7]",
+        "PALETKA 133 FOLIA [TAG 1_7_REWERS]",
+        "PALETKA 150 PAPIER [BEZ TAGU]",
+        "PALETKA 150 PAPIER [TAG REWERS]",
+        "PALETKA 150 PAPIER [TAG 1_7]",
+        "PALETKA 150 PAPIER [TAG 1_7_REWERS]",
+        "PALETKA 150 FOLIA [BEZ TAGU]",
+        "PALETKA 150 FOLIA [TAG REWERS]",
+        "PALETKA 150 FOLIA [TAG 1_7]",
+        "PALETKA 150 FOLIA [TAG 1_7_REWERS]",
+        "PALETKA 175 PAPIER [BEZ TAGU]",
+        "PALETKA 175 PAPIER [TAG REWERS]",
+        "PALETKA 175 PAPIER [TAG 1_7]",
+        "PALETKA 175 PAPIER [TAG 1_7_REWERS]",
+        "PALETKA 175 FOLIA [BEZ TAGU]",
+        "PALETKA 175 FOLIA [TAG REWERS]",
+        "PALETKA 175 FOLIA [TAG 1_7]",
+        "PALETKA 175 FOLIA [TAG 1_7_REWERS]"
+      ],
+      "rola": "etykieta"
+    },
+    "label_source": {
+      "znaczenie": "źródło etykiety",
+      "typ": "tekst",
+      "dozwolone": [
+        "rule_engine"
+      ],
+      "rola": "metadane"
+    },
+    "sampling": {
+      "znaczenie": "część próbkowania (siatka / losowanie)",
+      "typ": "tekst",
+      "dozwolone": [
+        "siatka",
+        "losowanie"
+      ],
+      "rola": "metadane"
+    }
+  }
+}

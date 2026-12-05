@@ -28,7 +28,7 @@
     },
     "grubosc_plyty": {
       "typ": "liczba",
-      "pytanie": "Podaj grubość płyty (1.14 lub 1.7):",
+      "pytanie": "Podaj grubość płyty (ok. 1.14 lub 1.7):",
       "zakres": [
         1.0,
         2.0
@@ -93,8 +93,13 @@
         ],
         [
           "grubosc_plyty",
-          "==",
-          1.14
+          ">=",
+          1.1
+        ],
+        [
+          "grubosc_plyty",
+          "<=",
+          1.19
         ],
         [
           "rodzaj_plyty",
@@ -118,8 +123,13 @@
         ],
         [
           "grubosc_plyty",
-          "==",
-          1.14
+          ">=",
+          1.1
+        ],
+        [
+          "grubosc_plyty",
+          "<=",
+          1.19
         ],
         [
           "rodzaj_plyty",
@@ -143,8 +153,13 @@
         ],
         [
           "grubosc_plyty",
-          "==",
-          1.7
+          ">=",
+          1.65
+        ],
+        [
+          "grubosc_plyty",
+          "<=",
+          1.75
         ],
         [
           "rodzaj_plyty",
@@ -168,8 +183,13 @@
         ],
         [
           "grubosc_plyty",
-          "==",
-          1.7
+          ">=",
+          1.65
+        ],
+        [
+          "grubosc_plyty",
+          "<=",
+          1.75
         ],
         [
           "rodzaj_plyty",

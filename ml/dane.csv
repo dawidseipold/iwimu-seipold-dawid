@@ -1,0 +1,1053 @@
+sample_id,rodzaj_zlecenia,liniatura,podloze,grubosc_plyty,rodzaj_plyty,decyzja,label_source,sampling
+1,flexcel,133,papier,1.1,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+2,flexcel,133,papier,1.1,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+3,flexcel,133,papier,1.11,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+4,flexcel,133,papier,1.11,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+5,flexcel,133,papier,1.12,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+6,flexcel,133,papier,1.12,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+7,flexcel,133,papier,1.13,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+8,flexcel,133,papier,1.13,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+9,flexcel,133,papier,1.14,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+10,flexcel,133,papier,1.14,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+11,flexcel,133,papier,1.15,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+12,flexcel,133,papier,1.15,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+13,flexcel,133,papier,1.16,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+14,flexcel,133,papier,1.16,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+15,flexcel,133,papier,1.17,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+16,flexcel,133,papier,1.17,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+17,flexcel,133,papier,1.18,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+18,flexcel,133,papier,1.18,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+19,flexcel,133,papier,1.19,awers,PALETKA 133 PAPIER [BEZ TAGU],rule_engine,siatka
+20,flexcel,133,papier,1.19,rewers,PALETKA 133 PAPIER [TAG REWERS],rule_engine,siatka
+21,flexcel,133,papier,1.65,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+22,flexcel,133,papier,1.65,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+23,flexcel,133,papier,1.66,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+24,flexcel,133,papier,1.66,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+25,flexcel,133,papier,1.67,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+26,flexcel,133,papier,1.67,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+27,flexcel,133,papier,1.68,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+28,flexcel,133,papier,1.68,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+29,flexcel,133,papier,1.69,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+30,flexcel,133,papier,1.69,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+31,flexcel,133,papier,1.7,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+32,flexcel,133,papier,1.7,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+33,flexcel,133,papier,1.71,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+34,flexcel,133,papier,1.71,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+35,flexcel,133,papier,1.72,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+36,flexcel,133,papier,1.72,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+37,flexcel,133,papier,1.73,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+38,flexcel,133,papier,1.73,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+39,flexcel,133,papier,1.74,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+40,flexcel,133,papier,1.74,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+41,flexcel,133,papier,1.75,awers,PALETKA 133 PAPIER [TAG 1_7],rule_engine,siatka
+42,flexcel,133,papier,1.75,rewers,PALETKA 133 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+43,flexcel,133,folia,1.1,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+44,flexcel,133,folia,1.1,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+45,flexcel,133,folia,1.11,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+46,flexcel,133,folia,1.11,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+47,flexcel,133,folia,1.12,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+48,flexcel,133,folia,1.12,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+49,flexcel,133,folia,1.13,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+50,flexcel,133,folia,1.13,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+51,flexcel,133,folia,1.14,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+52,flexcel,133,folia,1.14,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+53,flexcel,133,folia,1.15,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+54,flexcel,133,folia,1.15,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+55,flexcel,133,folia,1.16,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+56,flexcel,133,folia,1.16,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+57,flexcel,133,folia,1.17,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+58,flexcel,133,folia,1.17,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+59,flexcel,133,folia,1.18,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+60,flexcel,133,folia,1.18,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+61,flexcel,133,folia,1.19,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,siatka
+62,flexcel,133,folia,1.19,rewers,PALETKA 133 FOLIA [TAG REWERS],rule_engine,siatka
+63,flexcel,133,folia,1.65,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+64,flexcel,133,folia,1.65,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+65,flexcel,133,folia,1.66,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+66,flexcel,133,folia,1.66,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+67,flexcel,133,folia,1.67,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+68,flexcel,133,folia,1.67,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+69,flexcel,133,folia,1.68,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+70,flexcel,133,folia,1.68,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+71,flexcel,133,folia,1.69,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+72,flexcel,133,folia,1.69,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+73,flexcel,133,folia,1.7,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+74,flexcel,133,folia,1.7,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+75,flexcel,133,folia,1.71,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+76,flexcel,133,folia,1.71,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+77,flexcel,133,folia,1.72,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+78,flexcel,133,folia,1.72,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+79,flexcel,133,folia,1.73,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+80,flexcel,133,folia,1.73,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+81,flexcel,133,folia,1.74,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+82,flexcel,133,folia,1.74,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+83,flexcel,133,folia,1.75,awers,PALETKA 133 FOLIA [TAG 1_7],rule_engine,siatka
+84,flexcel,133,folia,1.75,rewers,PALETKA 133 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+85,flexcel,150,papier,1.1,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+86,flexcel,150,papier,1.1,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+87,flexcel,150,papier,1.11,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+88,flexcel,150,papier,1.11,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+89,flexcel,150,papier,1.12,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+90,flexcel,150,papier,1.12,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+91,flexcel,150,papier,1.13,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+92,flexcel,150,papier,1.13,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+93,flexcel,150,papier,1.14,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+94,flexcel,150,papier,1.14,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+95,flexcel,150,papier,1.15,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+96,flexcel,150,papier,1.15,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+97,flexcel,150,papier,1.16,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+98,flexcel,150,papier,1.16,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+99,flexcel,150,papier,1.17,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+100,flexcel,150,papier,1.17,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+101,flexcel,150,papier,1.18,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+102,flexcel,150,papier,1.18,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+103,flexcel,150,papier,1.19,awers,PALETKA 150 PAPIER [BEZ TAGU],rule_engine,siatka
+104,flexcel,150,papier,1.19,rewers,PALETKA 150 PAPIER [TAG REWERS],rule_engine,siatka
+105,flexcel,150,papier,1.65,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+106,flexcel,150,papier,1.65,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+107,flexcel,150,papier,1.66,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+108,flexcel,150,papier,1.66,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+109,flexcel,150,papier,1.67,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+110,flexcel,150,papier,1.67,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+111,flexcel,150,papier,1.68,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+112,flexcel,150,papier,1.68,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+113,flexcel,150,papier,1.69,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+114,flexcel,150,papier,1.69,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+115,flexcel,150,papier,1.7,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+116,flexcel,150,papier,1.7,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+117,flexcel,150,papier,1.71,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+118,flexcel,150,papier,1.71,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+119,flexcel,150,papier,1.72,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+120,flexcel,150,papier,1.72,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+121,flexcel,150,papier,1.73,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+122,flexcel,150,papier,1.73,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+123,flexcel,150,papier,1.74,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+124,flexcel,150,papier,1.74,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+125,flexcel,150,papier,1.75,awers,PALETKA 150 PAPIER [TAG 1_7],rule_engine,siatka
+126,flexcel,150,papier,1.75,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+127,flexcel,150,folia,1.1,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+128,flexcel,150,folia,1.1,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+129,flexcel,150,folia,1.11,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+130,flexcel,150,folia,1.11,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+131,flexcel,150,folia,1.12,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+132,flexcel,150,folia,1.12,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+133,flexcel,150,folia,1.13,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+134,flexcel,150,folia,1.13,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+135,flexcel,150,folia,1.14,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+136,flexcel,150,folia,1.14,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+137,flexcel,150,folia,1.15,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+138,flexcel,150,folia,1.15,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+139,flexcel,150,folia,1.16,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+140,flexcel,150,folia,1.16,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+141,flexcel,150,folia,1.17,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+142,flexcel,150,folia,1.17,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+143,flexcel,150,folia,1.18,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+144,flexcel,150,folia,1.18,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+145,flexcel,150,folia,1.19,awers,PALETKA 150 FOLIA [BEZ TAGU],rule_engine,siatka
+146,flexcel,150,folia,1.19,rewers,PALETKA 150 FOLIA [TAG REWERS],rule_engine,siatka
+147,flexcel,150,folia,1.65,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+148,flexcel,150,folia,1.65,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+149,flexcel,150,folia,1.66,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+150,flexcel,150,folia,1.66,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+151,flexcel,150,folia,1.67,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+152,flexcel,150,folia,1.67,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+153,flexcel,150,folia,1.68,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+154,flexcel,150,folia,1.68,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+155,flexcel,150,folia,1.69,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+156,flexcel,150,folia,1.69,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+157,flexcel,150,folia,1.7,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+158,flexcel,150,folia,1.7,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+159,flexcel,150,folia,1.71,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+160,flexcel,150,folia,1.71,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+161,flexcel,150,folia,1.72,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+162,flexcel,150,folia,1.72,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+163,flexcel,150,folia,1.73,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+164,flexcel,150,folia,1.73,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+165,flexcel,150,folia,1.74,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+166,flexcel,150,folia,1.74,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+167,flexcel,150,folia,1.75,awers,PALETKA 150 FOLIA [TAG 1_7],rule_engine,siatka
+168,flexcel,150,folia,1.75,rewers,PALETKA 150 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+169,flexcel,175,papier,1.1,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+170,flexcel,175,papier,1.1,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+171,flexcel,175,papier,1.11,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+172,flexcel,175,papier,1.11,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+173,flexcel,175,papier,1.12,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+174,flexcel,175,papier,1.12,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+175,flexcel,175,papier,1.13,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+176,flexcel,175,papier,1.13,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+177,flexcel,175,papier,1.14,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+178,flexcel,175,papier,1.14,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+179,flexcel,175,papier,1.15,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+180,flexcel,175,papier,1.15,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+181,flexcel,175,papier,1.16,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+182,flexcel,175,papier,1.16,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+183,flexcel,175,papier,1.17,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+184,flexcel,175,papier,1.17,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+185,flexcel,175,papier,1.18,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+186,flexcel,175,papier,1.18,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+187,flexcel,175,papier,1.19,awers,PALETKA 175 PAPIER [BEZ TAGU],rule_engine,siatka
+188,flexcel,175,papier,1.19,rewers,PALETKA 175 PAPIER [TAG REWERS],rule_engine,siatka
+189,flexcel,175,papier,1.65,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+190,flexcel,175,papier,1.65,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+191,flexcel,175,papier,1.66,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+192,flexcel,175,papier,1.66,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+193,flexcel,175,papier,1.67,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+194,flexcel,175,papier,1.67,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+195,flexcel,175,papier,1.68,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+196,flexcel,175,papier,1.68,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+197,flexcel,175,papier,1.69,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+198,flexcel,175,papier,1.69,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+199,flexcel,175,papier,1.7,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+200,flexcel,175,papier,1.7,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+201,flexcel,175,papier,1.71,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+202,flexcel,175,papier,1.71,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+203,flexcel,175,papier,1.72,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+204,flexcel,175,papier,1.72,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+205,flexcel,175,papier,1.73,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+206,flexcel,175,papier,1.73,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+207,flexcel,175,papier,1.74,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+208,flexcel,175,papier,1.74,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+209,flexcel,175,papier,1.75,awers,PALETKA 175 PAPIER [TAG 1_7],rule_engine,siatka
+210,flexcel,175,papier,1.75,rewers,PALETKA 175 PAPIER [TAG 1_7_REWERS],rule_engine,siatka
+211,flexcel,175,folia,1.1,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+212,flexcel,175,folia,1.1,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+213,flexcel,175,folia,1.11,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+214,flexcel,175,folia,1.11,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+215,flexcel,175,folia,1.12,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+216,flexcel,175,folia,1.12,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+217,flexcel,175,folia,1.13,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+218,flexcel,175,folia,1.13,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+219,flexcel,175,folia,1.14,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+220,flexcel,175,folia,1.14,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+221,flexcel,175,folia,1.15,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+222,flexcel,175,folia,1.15,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+223,flexcel,175,folia,1.16,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+224,flexcel,175,folia,1.16,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+225,flexcel,175,folia,1.17,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+226,flexcel,175,folia,1.17,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+227,flexcel,175,folia,1.18,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+228,flexcel,175,folia,1.18,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+229,flexcel,175,folia,1.19,awers,PALETKA 175 FOLIA [BEZ TAGU],rule_engine,siatka
+230,flexcel,175,folia,1.19,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,siatka
+231,flexcel,175,folia,1.65,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+232,flexcel,175,folia,1.65,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+233,flexcel,175,folia,1.66,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+234,flexcel,175,folia,1.66,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+235,flexcel,175,folia,1.67,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+236,flexcel,175,folia,1.67,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+237,flexcel,175,folia,1.68,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+238,flexcel,175,folia,1.68,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+239,flexcel,175,folia,1.69,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+240,flexcel,175,folia,1.69,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+241,flexcel,175,folia,1.7,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+242,flexcel,175,folia,1.7,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+243,flexcel,175,folia,1.71,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+244,flexcel,175,folia,1.71,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+245,flexcel,175,folia,1.72,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+246,flexcel,175,folia,1.72,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+247,flexcel,175,folia,1.73,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+248,flexcel,175,folia,1.73,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+249,flexcel,175,folia,1.74,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+250,flexcel,175,folia,1.74,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+251,flexcel,175,folia,1.75,awers,PALETKA 175 FOLIA [TAG 1_7],rule_engine,siatka
+252,flexcel,175,folia,1.75,rewers,PALETKA 175 FOLIA [TAG 1_7_REWERS],rule_engine,siatka
+253,proof,178,folia,1.44,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+254,flexcel,108,folia,1.2,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+255,flexcel,198,folia,1.76,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+256,flexcel,151,papier,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+257,flexcel,137,papier,1.93,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+258,flexcel,140,folia,1.55,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+259,proof,122,papier,1.56,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+260,proof,186,folia,1.27,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+261,proof,176,folia,1.35,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+262,flexcel,145,folia,1.68,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+263,flexcel,119,papier,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+264,proof,155,papier,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+265,flexcel,175,papier,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+266,proof,191,papier,1.07,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+267,flexcel,119,papier,1.13,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+268,proof,133,papier,1.57,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+269,flexcel,144,papier,1.84,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+270,flexcel,109,papier,1.77,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+271,proof,181,folia,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+272,proof,124,folia,1.64,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+273,flexcel,120,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+274,flexcel,178,folia,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+275,proof,178,folia,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+276,flexcel,103,papier,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+277,proof,167,folia,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+278,flexcel,107,folia,1.58,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+279,flexcel,155,papier,1.56,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+280,proof,160,papier,1.35,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+281,flexcel,121,papier,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+282,flexcel,103,papier,1.82,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+283,flexcel,128,folia,1.29,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+284,flexcel,112,folia,1.51,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+285,flexcel,167,papier,1.41,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+286,flexcel,132,papier,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+287,proof,109,folia,1.72,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+288,proof,172,papier,1.9,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+289,flexcel,115,papier,1.7,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+290,proof,116,papier,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+291,flexcel,163,folia,1.36,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+292,proof,134,papier,1.34,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+293,proof,191,papier,1.7,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+294,proof,177,folia,1.26,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+295,proof,172,folia,1.45,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+296,proof,108,papier,1.45,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+297,proof,146,folia,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+298,proof,181,folia,1.55,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+299,proof,186,papier,1.76,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+300,flexcel,166,papier,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+301,proof,158,papier,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+302,proof,176,papier,1.79,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+303,proof,149,papier,1.33,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+304,proof,168,papier,1.17,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+305,flexcel,117,papier,1.93,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+306,flexcel,145,papier,1.61,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+307,proof,102,papier,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+308,proof,147,folia,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+309,proof,149,folia,1.49,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+310,flexcel,116,folia,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+311,flexcel,126,folia,1.33,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+312,flexcel,185,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+313,proof,183,papier,1.9,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+314,proof,130,folia,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+315,flexcel,167,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+316,flexcel,173,folia,1.94,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+317,proof,110,folia,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+318,proof,123,papier,1.14,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+319,flexcel,137,papier,1.83,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+320,flexcel,197,papier,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+321,flexcel,129,folia,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+322,proof,200,folia,1.18,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+323,flexcel,104,papier,1.43,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+324,flexcel,115,folia,1.09,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+325,flexcel,189,papier,1.9,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+326,flexcel,147,papier,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+327,proof,166,papier,1.37,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+328,proof,174,folia,1.38,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+329,proof,194,folia,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+330,proof,106,folia,1.9,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+331,flexcel,118,papier,1.6,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+332,flexcel,104,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+333,flexcel,178,papier,1.98,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+334,flexcel,143,papier,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+335,proof,123,papier,1.13,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+336,flexcel,197,papier,1.29,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+337,flexcel,170,folia,1.58,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+338,proof,187,folia,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+339,proof,174,folia,1.13,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+340,proof,157,folia,1.08,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+341,flexcel,130,papier,1.49,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+342,flexcel,131,folia,1.52,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+343,flexcel,193,papier,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+344,flexcel,114,folia,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+345,flexcel,114,folia,1.42,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+346,flexcel,116,folia,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+347,flexcel,181,papier,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+348,flexcel,185,papier,1.67,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+349,proof,183,papier,1.8,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+350,proof,133,folia,1.77,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+351,flexcel,187,folia,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+352,proof,112,papier,1.93,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+353,proof,165,folia,1.87,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+354,proof,153,papier,1.27,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+355,flexcel,175,folia,1.82,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+356,proof,189,papier,1.48,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+357,proof,114,papier,1.83,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+358,proof,193,papier,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+359,flexcel,116,papier,1.28,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+360,proof,146,papier,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+361,flexcel,105,papier,1.17,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+362,proof,143,folia,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+363,flexcel,139,folia,1.32,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+364,flexcel,174,folia,1.8,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+365,flexcel,104,papier,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+366,proof,123,papier,1.64,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+367,flexcel,142,papier,1.04,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+368,proof,193,folia,1.9,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+369,proof,184,papier,1.05,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+370,flexcel,169,papier,1.84,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+371,flexcel,191,papier,1.98,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+372,flexcel,158,folia,1.63,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+373,flexcel,178,folia,1.13,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+374,flexcel,132,folia,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+375,flexcel,146,folia,1.38,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+376,flexcel,125,papier,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+377,proof,148,papier,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+378,proof,134,papier,1.51,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+379,flexcel,133,papier,1.38,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+380,flexcel,123,papier,1.8,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+381,flexcel,192,folia,1.48,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+382,proof,146,folia,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+383,proof,165,papier,1.81,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+384,flexcel,177,folia,1.07,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+385,proof,174,papier,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+386,flexcel,150,folia,1.92,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+387,flexcel,162,folia,1.09,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+388,flexcel,158,papier,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+389,flexcel,113,folia,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+390,flexcel,141,folia,1.44,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+391,flexcel,180,folia,1.95,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+392,proof,172,folia,1.05,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+393,flexcel,162,papier,1.17,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+394,flexcel,100,folia,1.48,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+395,flexcel,152,folia,1.77,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+396,flexcel,152,papier,1.23,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+397,proof,194,folia,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+398,proof,172,papier,1.49,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+399,flexcel,142,folia,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+400,flexcel,173,papier,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+401,flexcel,177,folia,1.27,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+402,proof,153,papier,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+403,flexcel,114,papier,1.94,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+404,proof,174,papier,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+405,proof,155,folia,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+406,flexcel,161,papier,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+407,flexcel,199,papier,1.72,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+408,flexcel,142,papier,1.27,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+409,flexcel,164,papier,1.12,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+410,flexcel,103,folia,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+411,proof,145,folia,1.83,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+412,proof,197,papier,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+413,proof,130,folia,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+414,flexcel,155,papier,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+415,proof,188,folia,1.28,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+416,flexcel,104,papier,1.67,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+417,proof,167,papier,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+418,proof,168,folia,1.87,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+419,proof,124,papier,1.14,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+420,flexcel,181,papier,1.01,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+421,proof,166,folia,1.03,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+422,proof,115,papier,1.82,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+423,flexcel,180,folia,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+424,flexcel,124,papier,1.67,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+425,flexcel,193,papier,1.77,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+426,flexcel,182,folia,1.45,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+427,proof,120,papier,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+428,flexcel,154,folia,1.55,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+429,proof,185,papier,1.15,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+430,flexcel,105,papier,1.01,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+431,proof,171,folia,1.99,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+432,flexcel,151,papier,1.07,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+433,proof,104,papier,1.89,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+434,flexcel,141,papier,1.37,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+435,flexcel,118,papier,1.98,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+436,proof,154,folia,1.25,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+437,flexcel,157,papier,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+438,flexcel,154,papier,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+439,flexcel,170,papier,1.65,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+440,flexcel,115,papier,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+441,flexcel,140,folia,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+442,proof,198,papier,1.95,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+443,proof,130,folia,1.43,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+444,flexcel,140,folia,1.98,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+445,proof,141,folia,1.21,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+446,flexcel,160,papier,1.92,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+447,proof,142,papier,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+448,proof,109,folia,1.35,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+449,flexcel,170,folia,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+450,flexcel,162,papier,1.24,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+451,proof,155,papier,1.43,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+452,flexcel,153,papier,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+453,flexcel,174,folia,1.89,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+454,flexcel,185,folia,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+455,proof,180,papier,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+456,flexcel,138,papier,1.04,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+457,proof,107,folia,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+458,proof,107,papier,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+459,proof,117,folia,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+460,flexcel,191,papier,1.44,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+461,flexcel,186,papier,1.37,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+462,proof,124,folia,1.67,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+463,flexcel,136,folia,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+464,flexcel,145,folia,1.42,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+465,flexcel,169,papier,1.71,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+466,proof,193,folia,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+467,flexcel,121,folia,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+468,proof,171,papier,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+469,flexcel,199,folia,1.56,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+470,flexcel,180,folia,1.65,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+471,flexcel,145,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+472,proof,184,folia,1.04,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+473,proof,147,folia,1.15,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+474,proof,124,folia,1.95,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+475,flexcel,123,papier,1.29,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+476,proof,200,folia,1.73,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+477,proof,108,papier,1.24,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+478,flexcel,186,folia,1.56,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+479,proof,167,folia,1.77,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+480,proof,173,papier,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+481,flexcel,134,folia,1.85,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+482,proof,153,folia,1.69,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+483,proof,150,papier,1.91,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+484,flexcel,112,folia,1.38,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+485,flexcel,150,folia,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+486,proof,102,papier,2.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+487,flexcel,163,papier,1.17,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+488,proof,131,papier,1.26,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+489,flexcel,193,folia,1.45,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+490,proof,114,folia,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+491,proof,128,papier,1.71,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+492,flexcel,172,folia,1.81,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+493,flexcel,148,folia,1.76,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+494,flexcel,152,folia,1.28,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+495,flexcel,178,papier,1.87,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+496,proof,151,folia,1.81,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+497,flexcel,155,folia,1.66,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+498,flexcel,110,folia,1.15,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+499,flexcel,174,folia,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+500,proof,100,papier,1.3,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+501,flexcel,178,folia,1.49,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+502,flexcel,186,papier,1.32,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+503,proof,141,papier,1.8,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+504,proof,122,folia,1.54,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+505,proof,193,papier,1.83,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+506,proof,105,papier,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+507,proof,111,folia,1.68,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+508,flexcel,166,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+509,flexcel,174,papier,1.8,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+510,proof,191,papier,1.1,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+511,proof,186,papier,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+512,flexcel,126,folia,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+513,flexcel,140,folia,1.9,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+514,flexcel,125,papier,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+515,flexcel,135,folia,1.86,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+516,proof,171,folia,1.45,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+517,proof,127,folia,1.89,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+518,proof,168,papier,1.68,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+519,proof,172,papier,1.81,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+520,flexcel,164,papier,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+521,flexcel,113,papier,1.58,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+522,flexcel,186,folia,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+523,proof,139,papier,1.92,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+524,proof,134,papier,1.1,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+525,proof,106,papier,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+526,proof,130,papier,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+527,flexcel,134,papier,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+528,flexcel,197,folia,1.5,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+529,flexcel,128,papier,1.9,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+530,proof,156,papier,1.89,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+531,proof,153,folia,1.74,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+532,flexcel,162,folia,1.02,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+533,flexcel,124,papier,1.32,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+534,proof,135,folia,1.0,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+535,proof,156,papier,1.79,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+536,flexcel,164,papier,1.86,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+537,flexcel,200,folia,1.68,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+538,flexcel,167,folia,1.26,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+539,proof,118,papier,1.56,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+540,proof,143,folia,1.32,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+541,flexcel,151,folia,1.43,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+542,proof,194,folia,1.74,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+543,proof,104,papier,1.24,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+544,proof,199,papier,1.26,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+545,flexcel,131,papier,1.05,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+546,proof,164,papier,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+547,flexcel,170,papier,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+548,proof,149,papier,1.23,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+549,proof,100,papier,1.11,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+550,flexcel,116,papier,1.11,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+551,proof,149,papier,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+552,proof,155,folia,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+553,flexcel,126,papier,1.32,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+554,proof,192,papier,1.87,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+555,proof,123,folia,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+556,flexcel,148,papier,1.49,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+557,flexcel,171,papier,1.15,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+558,proof,132,papier,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+559,proof,100,folia,1.19,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+560,proof,115,papier,1.71,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+561,proof,124,papier,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+562,flexcel,169,folia,1.49,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+563,proof,186,folia,1.62,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+564,proof,190,folia,2.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+565,proof,125,papier,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+566,proof,197,folia,1.91,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+567,proof,136,folia,1.82,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+568,proof,155,folia,1.11,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+569,proof,121,folia,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+570,proof,183,papier,1.87,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+571,flexcel,134,papier,1.01,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+572,proof,166,folia,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+573,proof,174,folia,1.32,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+574,flexcel,114,folia,1.23,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+575,flexcel,114,folia,1.7,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+576,proof,180,folia,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+577,proof,100,folia,1.01,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+578,flexcel,158,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+579,flexcel,190,papier,1.88,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+580,flexcel,116,folia,1.18,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+581,flexcel,105,papier,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+582,proof,134,folia,1.98,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+583,proof,101,papier,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+584,proof,185,folia,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+585,flexcel,161,papier,1.55,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+586,proof,175,folia,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+587,flexcel,157,papier,1.76,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+588,flexcel,115,papier,1.93,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+589,flexcel,101,papier,1.8,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+590,flexcel,143,papier,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+591,flexcel,189,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+592,flexcel,147,papier,1.36,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+593,proof,118,folia,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+594,flexcel,199,folia,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+595,proof,147,folia,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+596,flexcel,165,papier,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+597,proof,174,folia,1.73,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+598,flexcel,195,folia,1.44,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+599,flexcel,191,folia,1.87,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+600,flexcel,150,papier,1.0,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+601,proof,175,papier,1.02,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+602,flexcel,199,papier,1.81,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+603,flexcel,189,folia,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+604,proof,135,folia,1.57,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+605,proof,141,papier,1.6,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+606,flexcel,150,papier,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+607,proof,138,papier,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+608,proof,133,papier,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+609,proof,134,papier,1.96,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+610,proof,120,papier,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+611,flexcel,188,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+612,proof,198,papier,1.48,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+613,proof,147,papier,1.26,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+614,proof,100,papier,1.09,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+615,proof,165,folia,1.5,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+616,proof,123,papier,1.13,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+617,proof,177,papier,1.88,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+618,flexcel,110,folia,1.62,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+619,proof,196,folia,1.07,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+620,proof,195,papier,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+621,proof,109,folia,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+622,flexcel,140,folia,1.52,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+623,proof,125,papier,1.16,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+624,flexcel,137,folia,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+625,flexcel,129,folia,1.37,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+626,proof,111,folia,1.03,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+627,proof,120,folia,1.95,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+628,proof,123,folia,1.73,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+629,proof,126,papier,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+630,proof,165,papier,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+631,proof,124,folia,1.71,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+632,flexcel,158,folia,1.75,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+633,flexcel,153,folia,1.25,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+634,proof,129,papier,1.03,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+635,proof,189,papier,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+636,flexcel,128,papier,1.45,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+637,proof,154,folia,1.43,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+638,proof,136,papier,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+639,proof,148,folia,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+640,proof,137,folia,1.96,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+641,proof,125,folia,1.03,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+642,proof,115,folia,1.0,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+643,flexcel,161,papier,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+644,proof,153,folia,1.66,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+645,flexcel,199,papier,1.82,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+646,flexcel,137,papier,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+647,flexcel,192,folia,1.34,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+648,proof,194,papier,1.05,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+649,flexcel,162,papier,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+650,flexcel,183,papier,1.21,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+651,flexcel,144,papier,1.64,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+652,proof,155,folia,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+653,flexcel,106,papier,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+654,proof,143,papier,1.79,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+655,proof,139,papier,1.93,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+656,proof,141,folia,1.72,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+657,proof,166,folia,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+658,proof,162,folia,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+659,flexcel,117,papier,1.68,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+660,flexcel,158,papier,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+661,proof,190,folia,1.75,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+662,flexcel,145,folia,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+663,proof,130,papier,1.95,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+664,proof,174,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+665,flexcel,156,papier,1.72,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+666,flexcel,173,folia,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+667,proof,165,papier,1.34,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+668,proof,146,papier,1.26,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+669,flexcel,109,papier,1.67,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+670,flexcel,174,folia,1.3,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+671,flexcel,132,folia,1.19,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+672,flexcel,194,folia,1.75,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+673,flexcel,167,papier,1.13,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+674,proof,177,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+675,proof,168,folia,1.91,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+676,proof,197,folia,1.55,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+677,flexcel,196,folia,1.61,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+678,proof,131,folia,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+679,flexcel,198,folia,1.4,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+680,flexcel,154,papier,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+681,flexcel,188,folia,1.61,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+682,proof,117,folia,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+683,proof,132,folia,1.54,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+684,proof,144,folia,1.82,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+685,flexcel,124,papier,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+686,flexcel,131,folia,1.94,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+687,proof,175,folia,1.77,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+688,flexcel,110,papier,1.63,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+689,flexcel,124,folia,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+690,proof,130,papier,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+691,proof,141,papier,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+692,flexcel,129,folia,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+693,proof,100,papier,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+694,flexcel,113,folia,1.23,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+695,flexcel,178,folia,1.11,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+696,proof,145,folia,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+697,flexcel,115,papier,1.42,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+698,flexcel,188,folia,1.29,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+699,flexcel,107,folia,1.13,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+700,flexcel,125,papier,1.48,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+701,proof,167,papier,1.11,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+702,flexcel,158,papier,1.15,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+703,flexcel,155,papier,1.5,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+704,flexcel,180,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+705,proof,200,papier,1.52,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+706,proof,169,folia,1.11,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+707,proof,132,papier,1.46,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+708,proof,121,papier,1.37,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+709,flexcel,135,papier,1.79,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+710,flexcel,191,folia,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+711,proof,132,papier,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+712,flexcel,116,papier,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+713,proof,114,folia,1.88,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+714,proof,132,papier,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+715,proof,106,folia,1.05,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+716,proof,108,papier,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+717,proof,103,papier,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+718,flexcel,134,papier,1.02,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+719,proof,186,papier,1.83,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+720,flexcel,145,folia,1.04,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+721,proof,139,folia,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+722,proof,133,folia,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+723,flexcel,175,folia,1.46,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+724,proof,141,papier,1.63,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+725,flexcel,175,folia,1.12,rewers,PALETKA 175 FOLIA [TAG REWERS],rule_engine,losowanie
+726,proof,134,papier,1.16,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+727,proof,183,papier,1.4,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+728,flexcel,186,papier,1.99,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+729,proof,145,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+730,flexcel,196,folia,1.96,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+731,proof,119,folia,1.22,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+732,flexcel,195,papier,1.25,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+733,proof,157,folia,1.55,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+734,flexcel,137,folia,1.46,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+735,flexcel,104,folia,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+736,proof,162,papier,1.29,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+737,proof,176,papier,1.83,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+738,flexcel,115,papier,1.76,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+739,proof,152,papier,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+740,flexcel,164,folia,1.85,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+741,proof,100,papier,1.21,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+742,flexcel,178,folia,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+743,flexcel,189,papier,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+744,proof,184,folia,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+745,proof,121,papier,1.59,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+746,proof,130,folia,1.02,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+747,flexcel,110,papier,1.2,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+748,proof,152,papier,1.07,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+749,flexcel,186,papier,1.32,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+750,proof,124,papier,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+751,proof,126,folia,1.61,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+752,proof,180,folia,1.03,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+753,flexcel,110,folia,1.1,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+754,proof,146,folia,1.41,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+755,proof,186,folia,1.76,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+756,flexcel,169,folia,1.14,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+757,proof,104,papier,1.4,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+758,proof,147,folia,1.08,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+759,flexcel,181,folia,1.17,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+760,flexcel,132,papier,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+761,proof,198,folia,1.38,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+762,proof,180,folia,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+763,flexcel,132,papier,1.19,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+764,proof,180,folia,1.03,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+765,flexcel,136,folia,1.41,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+766,proof,180,folia,1.38,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+767,flexcel,194,folia,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+768,proof,127,papier,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+769,proof,146,papier,1.66,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+770,flexcel,137,papier,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+771,proof,138,folia,1.09,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+772,proof,150,folia,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+773,flexcel,121,folia,1.56,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+774,flexcel,153,papier,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+775,flexcel,193,papier,1.6,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+776,flexcel,200,papier,1.66,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+777,flexcel,139,papier,1.93,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+778,flexcel,198,papier,1.62,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+779,flexcel,168,folia,1.56,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+780,proof,133,folia,1.15,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+781,proof,150,papier,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+782,proof,157,folia,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+783,flexcel,188,folia,1.37,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+784,flexcel,105,papier,1.67,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+785,proof,178,papier,1.5,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+786,flexcel,124,folia,1.07,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+787,flexcel,186,folia,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+788,flexcel,197,folia,1.58,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+789,proof,110,papier,1.81,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+790,proof,124,folia,1.64,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+791,flexcel,161,folia,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+792,proof,112,papier,1.13,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+793,flexcel,180,papier,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+794,proof,171,papier,1.73,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+795,proof,102,folia,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+796,proof,143,folia,1.58,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+797,flexcel,167,papier,1.38,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+798,flexcel,113,papier,1.58,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+799,flexcel,152,folia,1.21,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+800,proof,157,papier,1.49,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+801,proof,109,folia,1.95,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+802,proof,122,folia,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+803,proof,108,folia,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+804,flexcel,189,folia,1.36,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+805,proof,143,papier,1.03,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+806,flexcel,137,folia,1.48,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+807,flexcel,104,papier,1.71,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+808,proof,152,folia,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+809,proof,194,folia,1.84,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+810,proof,128,papier,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+811,flexcel,115,folia,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+812,flexcel,187,folia,1.71,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+813,flexcel,144,folia,1.06,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+814,flexcel,129,papier,1.79,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+815,flexcel,128,papier,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+816,proof,168,folia,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+817,flexcel,183,papier,1.98,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+818,flexcel,136,folia,1.63,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+819,flexcel,180,papier,1.55,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+820,flexcel,197,folia,1.21,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+821,proof,171,folia,1.48,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+822,proof,187,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+823,proof,139,papier,1.09,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+824,proof,157,folia,1.73,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+825,proof,193,folia,1.61,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+826,proof,131,papier,1.86,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+827,proof,198,folia,1.22,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+828,flexcel,167,folia,1.87,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+829,proof,123,folia,1.04,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+830,proof,194,papier,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+831,proof,157,papier,1.92,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+832,flexcel,166,folia,1.8,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+833,flexcel,180,folia,1.62,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+834,flexcel,163,folia,1.12,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+835,proof,109,papier,1.22,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+836,proof,162,folia,1.85,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+837,proof,177,papier,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+838,proof,162,papier,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+839,proof,167,papier,1.43,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+840,proof,177,folia,1.91,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+841,flexcel,194,folia,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+842,proof,159,papier,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+843,proof,151,folia,1.44,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+844,flexcel,109,papier,1.51,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+845,flexcel,142,folia,1.06,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+846,flexcel,124,papier,1.72,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+847,flexcel,105,folia,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+848,proof,149,folia,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+849,flexcel,106,folia,1.83,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+850,flexcel,175,folia,1.91,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+851,proof,164,papier,1.86,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+852,flexcel,130,papier,1.43,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+853,flexcel,167,folia,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+854,proof,160,papier,1.63,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+855,proof,151,papier,1.74,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+856,proof,153,papier,1.6,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+857,proof,113,papier,1.2,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+858,flexcel,111,folia,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+859,flexcel,127,folia,1.11,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+860,flexcel,181,papier,1.28,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+861,proof,129,papier,1.53,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+862,flexcel,173,folia,1.17,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+863,flexcel,117,folia,1.36,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+864,proof,181,papier,1.39,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+865,proof,131,papier,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+866,flexcel,183,folia,1.15,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+867,proof,148,papier,1.79,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+868,flexcel,111,folia,1.2,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+869,proof,182,papier,1.24,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+870,proof,118,papier,1.23,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+871,proof,139,folia,1.24,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+872,flexcel,117,papier,1.18,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+873,proof,113,papier,1.44,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+874,proof,186,papier,1.9,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+875,flexcel,177,papier,1.93,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+876,proof,163,folia,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+877,flexcel,200,papier,1.61,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+878,flexcel,184,folia,1.5,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+879,proof,146,folia,1.08,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+880,proof,158,papier,1.47,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+881,proof,141,papier,1.57,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+882,flexcel,164,folia,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+883,flexcel,122,papier,1.8,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+884,flexcel,177,folia,1.67,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+885,proof,189,papier,1.31,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+886,proof,175,papier,1.83,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+887,flexcel,194,papier,1.34,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+888,flexcel,162,papier,1.21,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+889,proof,119,folia,1.05,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+890,flexcel,177,papier,1.05,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+891,proof,168,folia,1.19,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+892,proof,122,folia,1.98,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+893,flexcel,192,folia,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+894,flexcel,200,folia,1.42,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+895,flexcel,127,papier,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+896,proof,100,papier,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+897,flexcel,125,folia,1.78,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+898,flexcel,158,papier,1.74,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+899,flexcel,121,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+900,flexcel,136,folia,1.89,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+901,proof,121,folia,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+902,flexcel,177,papier,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+903,proof,175,papier,1.37,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+904,proof,117,papier,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+905,proof,148,folia,1.87,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+906,flexcel,174,folia,1.13,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+907,proof,141,folia,1.4,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+908,flexcel,107,papier,2.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+909,proof,176,folia,1.09,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+910,proof,113,papier,1.17,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+911,proof,146,papier,1.29,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+912,flexcel,121,folia,1.54,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+913,flexcel,126,folia,1.27,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+914,proof,127,papier,1.02,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+915,flexcel,140,folia,1.22,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+916,flexcel,163,papier,1.25,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+917,proof,116,folia,1.64,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+918,flexcel,116,papier,1.39,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+919,flexcel,185,papier,1.85,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+920,proof,152,papier,1.86,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+921,flexcel,130,papier,1.62,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+922,flexcel,160,papier,1.12,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+923,proof,194,papier,1.73,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+924,proof,105,folia,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+925,flexcel,175,papier,1.82,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+926,flexcel,162,papier,1.42,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+927,flexcel,124,papier,1.5,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+928,flexcel,151,folia,1.86,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+929,flexcel,179,folia,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+930,proof,178,folia,1.29,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+931,proof,152,folia,1.19,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+932,flexcel,145,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+933,flexcel,192,papier,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+934,proof,135,folia,1.66,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+935,proof,199,papier,1.09,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+936,proof,162,folia,1.09,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+937,flexcel,179,folia,1.38,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+938,flexcel,148,folia,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+939,proof,177,papier,1.34,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+940,flexcel,129,folia,1.94,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+941,flexcel,102,papier,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+942,flexcel,132,folia,1.61,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+943,proof,105,papier,1.35,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+944,flexcel,175,papier,1.84,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+945,proof,195,folia,1.05,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+946,flexcel,154,papier,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+947,proof,175,folia,1.89,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+948,proof,155,folia,1.41,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+949,flexcel,124,folia,1.23,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+950,proof,134,folia,1.44,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+951,proof,164,papier,1.75,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+952,flexcel,110,papier,1.12,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+953,proof,164,papier,1.2,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+954,flexcel,184,folia,1.05,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+955,flexcel,158,papier,1.14,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+956,flexcel,117,folia,1.68,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+957,flexcel,133,folia,1.17,awers,PALETKA 133 FOLIA [BEZ TAGU],rule_engine,losowanie
+958,proof,113,papier,1.18,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+959,proof,107,papier,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+960,proof,103,papier,1.53,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+961,flexcel,158,papier,1.78,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+962,flexcel,141,folia,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+963,proof,152,folia,1.71,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+964,proof,171,papier,1.16,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+965,proof,117,papier,1.8,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+966,proof,142,papier,1.76,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+967,flexcel,185,folia,1.33,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+968,flexcel,165,folia,1.89,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+969,flexcel,177,papier,1.31,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+970,proof,145,folia,1.65,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+971,proof,129,folia,1.57,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+972,proof,134,folia,1.28,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+973,proof,161,papier,1.62,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+974,proof,133,folia,1.62,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+975,flexcel,168,folia,1.07,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+976,proof,105,papier,1.43,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+977,flexcel,122,papier,1.44,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+978,flexcel,177,papier,1.85,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+979,proof,155,papier,1.76,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+980,proof,154,papier,1.08,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+981,flexcel,193,folia,1.49,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+982,flexcel,164,folia,2.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+983,proof,107,papier,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+984,proof,151,folia,1.33,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+985,flexcel,147,folia,1.97,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+986,proof,159,papier,1.43,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+987,proof,109,folia,1.0,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+988,proof,137,folia,1.54,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+989,flexcel,103,papier,1.57,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+990,proof,110,folia,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+991,proof,163,papier,1.32,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+992,flexcel,131,papier,1.29,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+993,proof,123,papier,1.91,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+994,flexcel,115,folia,1.49,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+995,proof,200,folia,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+996,proof,135,papier,1.68,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+997,flexcel,158,folia,2.0,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+998,flexcel,111,folia,1.34,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+999,flexcel,186,papier,1.94,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1000,proof,138,folia,1.67,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1001,proof,130,folia,1.44,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1002,flexcel,145,folia,1.92,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1003,flexcel,180,folia,1.27,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1004,proof,164,folia,1.08,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1005,proof,151,folia,1.64,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1006,proof,168,folia,1.81,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1007,proof,133,folia,1.12,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1008,proof,153,folia,1.99,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1009,proof,123,papier,1.76,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1010,flexcel,117,papier,1.98,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1011,proof,117,papier,1.66,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1012,proof,169,papier,1.01,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1013,flexcel,158,folia,1.02,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1014,flexcel,110,papier,1.52,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1015,proof,144,folia,1.44,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1016,proof,145,folia,1.63,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1017,proof,101,folia,1.18,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1018,flexcel,134,folia,1.68,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1019,flexcel,120,folia,1.66,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1020,flexcel,119,folia,1.96,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1021,flexcel,149,folia,1.3,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1022,proof,177,papier,1.74,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1023,flexcel,104,papier,1.35,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1024,flexcel,136,papier,1.32,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1025,flexcel,165,papier,1.61,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1026,flexcel,152,folia,1.22,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1027,proof,110,folia,1.47,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1028,flexcel,170,papier,1.18,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1029,flexcel,122,folia,1.45,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1030,proof,108,papier,1.14,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1031,flexcel,193,papier,1.2,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1032,flexcel,153,papier,1.3,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1033,flexcel,196,folia,1.01,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1034,flexcel,172,folia,1.19,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1035,proof,198,papier,1.55,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1036,proof,106,folia,1.06,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1037,flexcel,162,papier,1.42,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1038,flexcel,150,papier,1.66,rewers,PALETKA 150 PAPIER [TAG 1_7_REWERS],rule_engine,losowanie
+1039,flexcel,107,folia,1.73,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1040,flexcel,152,papier,1.72,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1041,flexcel,131,folia,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1042,flexcel,102,papier,1.97,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1043,proof,122,folia,1.46,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1044,flexcel,152,folia,1.09,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1045,flexcel,186,folia,1.38,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1046,flexcel,179,papier,1.59,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1047,proof,193,papier,1.26,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1048,flexcel,165,folia,1.54,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1049,proof,108,folia,1.68,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1050,proof,131,papier,1.41,awers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1051,flexcel,176,papier,1.28,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie
+1052,proof,102,folia,1.73,rewers,PRZEKAZUJĘ GRAFIKOM,rule_engine,losowanie

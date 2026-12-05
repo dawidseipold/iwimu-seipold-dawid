@@ -1,4 +1,4 @@
-# Obsługa zleceń DTP – system ekspertowy (Z2, Z3)
+# Obsługa zleceń DTP – system ekspertowy (Z2–Z4)
 
 Dawid Seipold, gr. 3
 
@@ -13,13 +13,17 @@ python se/test_moja_dziedzina.py
 python se/silnik.py
 python se/weryfikacja.py wiedza/moja_dziedzina.json
 python -m streamlit run app.py
+python ml/generator.py
+python ml/podzial.py
+python ml/trening.py
+python ml/porownanie.py
 ```
 
 `kawa.json` zostaje w repo, bo korzysta z niego `test_silnik.py`, a `kawa_z_bledami.json` służy do sprawdzenia weryfikatora (ma wykryć 10 problemów).
 
 ## Baza
 
-- P1–P4 – ustalają `tag` z grubości i rodzaju płyty (wniosek pośredni)
+- P1–P4 – ustalają `tag` z grubości i rodzaju płyty (wniosek pośredni); od Z4 grubość ma tolerancję: 1.10–1.19 zamiast 1.14 i 1.65–1.75 zamiast 1.7
 - R1 – proof idzie do grafików
 - R2–R25 – liniatura + podłoże + tag dają paletkę
 - R26 – reguła zapasowa: flexcel z liniaturą 100–200, dla której nie ma paletki, też idzie do grafików
@@ -66,3 +70,42 @@ W mojej bazie weryfikator nie zgłasza żadnych błędów ani uwag, więc nie ma
 ## Aplikacja
 
 `python -m streamlit run app.py` – formularz budowany z `moja_dziedzina.json` (liczby → suwak, wybór → przyciski), po „Doradź” wynik, opis „co to?” i panel „Jak do tego doszedłem?”, w panelu bocznym raport weryfikacji. Komunikat o braku decyzji jest w kodzie, ale z formularza się do niego nie dojdzie: suwak liniatury ma zakres 100–200, a w tym zakresie R26 zawsze łapie zlecenie flexcel.
+
+## Uczenie drzewa (Z4)
+
+### Zmiana w bazie
+
+W Z2–Z3 tag wymagał dokładnie grubości 1.14 albo 1.7. Wtedy każda z 24 paletek wynikała z jednej jedynej kombinacji wejść, więc nie dało się zebrać ok. 10 niezależnych przypadków na decyzję, a przy podziale grupowanym każda paletka trafiałaby w całości do treningu albo do testu. P1–P4 dostały tolerancję grubości płyty (1.10–1.19 i 1.65–1.75). Każda paletka ma teraz 10–11 różnych wejść. Format, weryfikator (0 problemów) i testy (5/5, 9/9, nowy T9 sprawdza tolerancję) dalej przechodzą.
+
+### Dane
+
+- `ml/generator.py` – wejścia z domen w JSON, etykieta z silnika w przód (`label_source = rule_engine`), seed 42.
+- Próbkowanie: (A) pełne wyliczenie obszaru paletek – flexcel × liniatura 133/150/175 × podłoże × grubość w tolerancjach co 0.01 × rodzaj płyty (252 przypadki), bo losowanie jednostajne prawie nie trafia w dokładną liniaturę i wąski zakres grubości; (B) 800 losowań jednostajnych z całej domeny.
+- Wynik: 1052 wiersze, 1045 unikalnych wejść, 25 klas. `ml/luki.json` jest pusty: w zakresie 100–200 każde zlecenie flexcel łapie R26, a proof łapie R1.
+- Słownik danych i metadane: `ml/metadane.json`. Do X trafia tylko 5 danych wejściowych; `tag` (wniosek pośredni), `sample_id`, `label_source` i `sampling` nie trafiają do X.
+- Szum etykiet: brak.
+
+### Podział
+
+`ml/podzial.py`: StratifiedGroupKFold(5, shuffle, random_state=42), pierwszy fold jako test. Grupa = identyczna kombinacja wejść, warstwowanie po decyzji. Trening 842, test 210; każda klasa jest w obu częściach (paletki: 8–9 w treningu, 2–3 w teście). Identyfikatory testu są w `ml/podzial.json`; test nie jest otwierany do Z6.
+
+### Drzewo
+
+`ml/trening.py`: Pipeline z OneHotEncoder dla `rodzaj_zlecenia`, `podloze`, `rodzaj_plyty` (liczby bez zmian) i DecisionTreeClassifier(gini, max_depth=None, random_state=42), fit tylko na treningu. Głębokość 11, 35 liści, w korzeniu `rodzaj_zlecenia_flexcel <= 0.5`. Zgodność z etykietami silnika na treningu: 1.000. Wynik: `ml/drzewo.txt`, `ml/drzewo.png`.
+
+Pełne drzewo, bo etykiety pochodzą z silnika i nie mają szumu; dobór głębokości to temat Z5.
+
+### Porównanie drzewo – reguły (`ml/porownanie.py`)
+
+1. **Zgodne: korzeń = R1.** `rodzaj_zlecenia_flexcel <= 0.5 → GRAFIKOM` to dokładnie R1 (proof → grafikom). Drzewo samo uznało tę cechę za najlepszy pierwszy podział, tak jak w drzewie z Z1.
+2. **Zgodne: liniatura.** Progi 132.5 < liniatura ≤ 133.5 (i analogicznie 149.5–150.5, 174.5–175.5) odpowiadają warunkom `liniatura == 133/150/175` z R2–R25, a poza nimi drzewo daje GRAFIKOM jak R26. Dla liczb całkowitych to te same reguły.
+3. **Niezgodne: granice tolerancji grubości.** Drzewo oddziela płyty 1.14 od 1.7 progiem ok. 1.42 (środek przerwy między 1.19 a 1.65), a nie granicami 1.10/1.19 i 1.65/1.75 z P1–P4. Np. flexcel/133/papier/1.25/awers: silnik → GRAFIKOM (brak tagu, R26), drzewo → PALETKA 133 PAPIER [BEZ TAGU]. Przyczyna: w treningu prawie nie ma przykładów z liniaturą 133/150/175 i grubością spoza tolerancji, więc drzewo nie ma czego się nauczyć o tych granicach.
+
+Na całej siatce domeny (81 608 wejść) drzewo zgadza się z silnikiem w 98,96%, ale w obszarze paletek (flexcel, liniatura 133/150/175, każda grubość 1.00–2.00) tylko w 30%. Wysoki wynik ogólny bierze się z tego, że większość domeny to proof i R26.
+
+### Ograniczenia
+
+- Etykiety daje mój silnik, więc zgodność mierzy tylko, jak drzewo odtwarza reguły, a nie czy reguły są trafne (to walidacja z ekspertem).
+- Klasy są mocno niezrównoważone: 797 × GRAFIKOM wobec 10–12 na każdą paletkę.
+- Próbkowanie (A) wylicza tylko grubości w tolerancji, stąd błąd z porównania 3. Dodanie przypadków z liniaturą standardową i grubością tuż poza tolerancją powinno go usunąć.
+- Tolerancja grubości jest moim założeniem dodanym w Z4, a nie wymogiem z Z1.
